@@ -1,0 +1,673 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		10AB4BCE2E3D3874003AF338 /* Find The Beer Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 10AB4BCD2E3D3874003AF338 /* Find The Beer Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		10AB4BCF2E3D3874003AF338 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 10AB4BC12E3D3873003AF338 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 10AB4BCC2E3D3874003AF338;
+			remoteInfo = "Find The Beer Watch App";
+		};
+		10AB4BDD2E3D387A003AF338 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 10AB4BC12E3D3873003AF338 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 10AB4BCC2E3D3874003AF338;
+			remoteInfo = "Find The Beer Watch App";
+		};
+		10AB4BE72E3D387A003AF338 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 10AB4BC12E3D3873003AF338 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 10AB4BCC2E3D3874003AF338;
+			remoteInfo = "Find The Beer Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		10AB4BF32E3D387B003AF338 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				10AB4BCE2E3D3874003AF338 /* Find The Beer Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		10AB4BC72E3D3874003AF338 /* Find The Beer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Find The Beer.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		10AB4BCD2E3D3874003AF338 /* Find The Beer Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Find The Beer Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		10AB4BDC2E3D387A003AF338 /* Find The Beer Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Find The Beer Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		10AB4BE62E3D387A003AF338 /* Find The Beer Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Find The Beer Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		10AB4BD12E3D3874003AF338 /* Find The Beer Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Find The Beer Watch App";
+			sourceTree = "<group>";
+		};
+		10AB4BDF2E3D387A003AF338 /* Find The Beer Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Find The Beer Watch AppTests";
+			sourceTree = "<group>";
+		};
+		10AB4BE92E3D387A003AF338 /* Find The Beer Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Find The Beer Watch AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		10AB4BCA2E3D3874003AF338 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		10AB4BD92E3D387A003AF338 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		10AB4BE32E3D387A003AF338 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		10AB4BC02E3D3873003AF338 = {
+			isa = PBXGroup;
+			children = (
+				10AB4BD12E3D3874003AF338 /* Find The Beer Watch App */,
+				10AB4BDF2E3D387A003AF338 /* Find The Beer Watch AppTests */,
+				10AB4BE92E3D387A003AF338 /* Find The Beer Watch AppUITests */,
+				10AB4BC82E3D3874003AF338 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		10AB4BC82E3D3874003AF338 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				10AB4BC72E3D3874003AF338 /* Find The Beer.app */,
+				10AB4BCD2E3D3874003AF338 /* Find The Beer Watch App.app */,
+				10AB4BDC2E3D387A003AF338 /* Find The Beer Watch AppTests.xctest */,
+				10AB4BE62E3D387A003AF338 /* Find The Beer Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		10AB4BC62E3D3874003AF338 /* Find The Beer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 10AB4BF42E3D387B003AF338 /* Build configuration list for PBXNativeTarget "Find The Beer" */;
+			buildPhases = (
+				10AB4BC52E3D3874003AF338 /* Resources */,
+				10AB4BF32E3D387B003AF338 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				10AB4BD02E3D3874003AF338 /* PBXTargetDependency */,
+			);
+			name = "Find The Beer";
+			packageProductDependencies = (
+			);
+			productName = "Find The Beer";
+			productReference = 10AB4BC72E3D3874003AF338 /* Find The Beer.app */;
+			productType = "com.apple.product-type.application.watchapp2-container";
+		};
+		10AB4BCC2E3D3874003AF338 /* Find The Beer Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 10AB4BF02E3D387B003AF338 /* Build configuration list for PBXNativeTarget "Find The Beer Watch App" */;
+			buildPhases = (
+				10AB4BC92E3D3874003AF338 /* Sources */,
+				10AB4BCA2E3D3874003AF338 /* Frameworks */,
+				10AB4BCB2E3D3874003AF338 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				10AB4BD12E3D3874003AF338 /* Find The Beer Watch App */,
+			);
+			name = "Find The Beer Watch App";
+			packageProductDependencies = (
+			);
+			productName = "Find The Beer Watch App";
+			productReference = 10AB4BCD2E3D3874003AF338 /* Find The Beer Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		10AB4BDB2E3D387A003AF338 /* Find The Beer Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 10AB4BF72E3D387B003AF338 /* Build configuration list for PBXNativeTarget "Find The Beer Watch AppTests" */;
+			buildPhases = (
+				10AB4BD82E3D387A003AF338 /* Sources */,
+				10AB4BD92E3D387A003AF338 /* Frameworks */,
+				10AB4BDA2E3D387A003AF338 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				10AB4BDE2E3D387A003AF338 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				10AB4BDF2E3D387A003AF338 /* Find The Beer Watch AppTests */,
+			);
+			name = "Find The Beer Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "Find The Beer Watch AppTests";
+			productReference = 10AB4BDC2E3D387A003AF338 /* Find The Beer Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		10AB4BE52E3D387A003AF338 /* Find The Beer Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 10AB4BFA2E3D387B003AF338 /* Build configuration list for PBXNativeTarget "Find The Beer Watch AppUITests" */;
+			buildPhases = (
+				10AB4BE22E3D387A003AF338 /* Sources */,
+				10AB4BE32E3D387A003AF338 /* Frameworks */,
+				10AB4BE42E3D387A003AF338 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				10AB4BE82E3D387A003AF338 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				10AB4BE92E3D387A003AF338 /* Find The Beer Watch AppUITests */,
+			);
+			name = "Find The Beer Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "Find The Beer Watch AppUITests";
+			productReference = 10AB4BE62E3D387A003AF338 /* Find The Beer Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		10AB4BC12E3D3873003AF338 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					10AB4BC62E3D3874003AF338 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					10AB4BCC2E3D3874003AF338 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					10AB4BDB2E3D387A003AF338 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 10AB4BCC2E3D3874003AF338;
+					};
+					10AB4BE52E3D387A003AF338 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 10AB4BCC2E3D3874003AF338;
+					};
+				};
+			};
+			buildConfigurationList = 10AB4BC42E3D3873003AF338 /* Build configuration list for PBXProject "Find The Beer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 10AB4BC02E3D3873003AF338;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 10AB4BC82E3D3874003AF338 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				10AB4BC62E3D3874003AF338 /* Find The Beer */,
+				10AB4BCC2E3D3874003AF338 /* Find The Beer Watch App */,
+				10AB4BDB2E3D387A003AF338 /* Find The Beer Watch AppTests */,
+				10AB4BE52E3D387A003AF338 /* Find The Beer Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		10AB4BC52E3D3874003AF338 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		10AB4BCB2E3D3874003AF338 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		10AB4BDA2E3D387A003AF338 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		10AB4BE42E3D387A003AF338 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		10AB4BC92E3D3874003AF338 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		10AB4BD82E3D387A003AF338 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		10AB4BE22E3D387A003AF338 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		10AB4BD02E3D3874003AF338 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 10AB4BCC2E3D3874003AF338 /* Find The Beer Watch App */;
+			targetProxy = 10AB4BCF2E3D3874003AF338 /* PBXContainerItemProxy */;
+		};
+		10AB4BDE2E3D387A003AF338 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 10AB4BCC2E3D3874003AF338 /* Find The Beer Watch App */;
+			targetProxy = 10AB4BDD2E3D387A003AF338 /* PBXContainerItemProxy */;
+		};
+		10AB4BE82E3D387A003AF338 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 10AB4BCC2E3D3874003AF338 /* Find The Beer Watch App */;
+			targetProxy = 10AB4BE72E3D387A003AF338 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		10AB4BEE2E3D387B003AF338 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4PYMMRUB4D;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		10AB4BEF2E3D387B003AF338 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 4PYMMRUB4D;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		10AB4BF12E3D387B003AF338 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4PYMMRUB4D;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Find The Beer";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "$(CURRENT_PROJECT_VERSION)";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "RenardDev.Find-The-Beer.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Debug;
+		};
+		10AB4BF22E3D387B003AF338 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4PYMMRUB4D;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Find The Beer";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "$(CURRENT_PROJECT_VERSION)";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "RenardDev.Find-The-Beer.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Release;
+		};
+		10AB4BF52E3D387B003AF338 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4PYMMRUB4D;
+				INFOPLIST_KEY_CFBundleDisplayName = "Find The Beer";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "RenardDev.Find-The-Beer";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		10AB4BF62E3D387B003AF338 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4PYMMRUB4D;
+				INFOPLIST_KEY_CFBundleDisplayName = "Find The Beer";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "RenardDev.Find-The-Beer";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		10AB4BF82E3D387B003AF338 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4PYMMRUB4D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "RenardDev.Find-The-Beer-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Find The Beer Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Find The Beer Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Debug;
+		};
+		10AB4BF92E3D387B003AF338 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4PYMMRUB4D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "RenardDev.Find-The-Beer-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Find The Beer Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Find The Beer Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Release;
+		};
+		10AB4BFB2E3D387B003AF338 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4PYMMRUB4D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "RenardDev.Find-The-Beer-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "Find The Beer Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Debug;
+		};
+		10AB4BFC2E3D387B003AF338 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4PYMMRUB4D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "RenardDev.Find-The-Beer-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "Find The Beer Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.5;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		10AB4BC42E3D3873003AF338 /* Build configuration list for PBXProject "Find The Beer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10AB4BEE2E3D387B003AF338 /* Debug */,
+				10AB4BEF2E3D387B003AF338 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		10AB4BF02E3D387B003AF338 /* Build configuration list for PBXNativeTarget "Find The Beer Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10AB4BF12E3D387B003AF338 /* Debug */,
+				10AB4BF22E3D387B003AF338 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		10AB4BF42E3D387B003AF338 /* Build configuration list for PBXNativeTarget "Find The Beer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10AB4BF52E3D387B003AF338 /* Debug */,
+				10AB4BF62E3D387B003AF338 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		10AB4BF72E3D387B003AF338 /* Build configuration list for PBXNativeTarget "Find The Beer Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10AB4BF82E3D387B003AF338 /* Debug */,
+				10AB4BF92E3D387B003AF338 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		10AB4BFA2E3D387B003AF338 /* Build configuration list for PBXNativeTarget "Find The Beer Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10AB4BFB2E3D387B003AF338 /* Debug */,
+				10AB4BFC2E3D387B003AF338 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 10AB4BC12E3D3873003AF338 /* Project object */;
+}
